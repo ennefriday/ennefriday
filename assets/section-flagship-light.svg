@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="Flagship build. The platform I'm proudest of">
+<title>Flagship build. The platform I'm proudest of</title>
+<style> @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs><linearGradient id="sig" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F6BFF"/><stop offset=".55" stop-color="#4C9BFF"/><stop offset="1" stop-color="#7CC4FF"/></linearGradient></defs>
+
+<text x="2" y="30" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#4C9BFF">01</text>
+<text x="34" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Ubuntu, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-.6" fill="#0B1220">Flagship build</text>
+<text x="238" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Ubuntu, Helvetica, Arial, sans-serif" font-size="13.5" fill="#4B5568">The platform I'm proudest of</text>
+<rect x="2" y="48" width="896" height="1" fill="#D5DCE8"/>
+<rect x="2" y="47" width="120" height="3" rx="1.5" fill="url(#sig)"/>
+
+</svg>
